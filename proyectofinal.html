@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estructura Básica (HTML + CSS)</title>
+  <link rel="stylesheet" href="./estilosfinal.css">
+</head>
+<body>
+  <!-- Header sticky -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#inicio" class="brand">
+        <img src="logo.jpg" alt="Logo" class="logo">
+        <strong>MF motores</strong>
+      </a>
+      <nav>
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#caracteristicas">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1) HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-row">
+        <div class="hero-text">
+          <h1>Rectificacion de motores y tapas de cilindro </h1>
+          <p>Calidad, precisión y confianza para que tu motor rinda como nuevo</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contacto">Empieza ahora</a>
+            <a class="btn btn-ghost" href="#caracteristicas">Ver más</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="tapa3.jpg" alt="Imagen de portada de ejemplo">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2) FEATURES -->
+    <section id="caracteristicas" class="features">
+      <div class="container">
+        <header class="section-head">
+          <h2>Servicios</h2>
+          <p>A continuacion estan algunos de nuestros servicios </p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature card">
+            <div class="icon"></div>
+            <h3>Rectificación de cilindros</h3>
+            <p> Restauramos los cilindros de tu motor a su medida exacta, eliminando desgastes y rayaduras, para que tu motor recupere la potencia y el rendimiento original.</p>
+          </article>
+          <article class="feature card">
+            <div class="icon"></div>
+            <h3>Pulido y reparación de tapas de motor</h3>
+            <p>Pulimos y repararemos las tapas de tu motor, asegurando un sellado perfecto y prolongando la vida útil de las piezas. Además, mejoramos la apariencia y funcionamiento interno del motor.</p>
+          </article>
+          <article class="feature card">
+            <div class="icon"></div>
+            <h3>Reemplazo de juntas y sellos</h3>
+            <p>Cambiamos juntas y sellos dañados para evitar fugas y pérdidas de presión, garantizando que tu motor funcione de manera confiable y sin contratiempos. </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) ABOUT -->
+    <section id="nosotros" class="about">
+      <div class="container about-row">
+        <div class="about-img">
+          <img src="tapa.jpg" alt="Foto de equipo o producto">
+        </div>
+        <div class="about-text">
+          <h2>Sobre nosotros</h2>
+          <p>Con más de 10 años de experiencia en el cuidado y reparación de motores, nuestro equipo se dedica a ofrecer servicios de máxima calidad y precisión. Nos apasiona que cada motor funcione como nuevo, combinando técnica especializada, compromiso y confianza en cada trabajo. Nuestro objetivo es garantizar durabilidad, rendimiento y tranquilidad para todos nuestros clientes.</p>
+          <a class="btn btn-primary" href="#contacto">Contactanos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) GALERÍA / CARDS -->
+    <section id="galeria" class="gallery">
+      <div class="container">
+        <header class="section-head center">
+          <h2>Estos son algunos de nuestros trabajos</h2>
+        </header>
+        <div class="cards"> 
+          <article class="card">
+            <img src="tapa2.jpg" alt="Imagen 1">
+            <div class="card-body"> 
+              <h3>Tapa de cilindro Fiat</h3>
+              <p>Asientos-Plano-Cambio de guías-Soldadura-Armado-Regulado
+</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="tapa4.jpg" alt="Imagen 2">
+            <div class="card-body"> 
+              <h3>Tapa de cilindro Fiat Fire 1.4 </h3> 
+              <p>Asientos-Plano-Cambio de guías-Soldadura-Armado-Regulado</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="tapa5.jpg" alt="Imagen 3">
+            <div class="card-body"> 
+              <h3>tapa de cilindro Nissan </h3>
+              <p>Asientos-Plano-Cambio de guías-Soldadura-Armado-Regulado</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5) CONTACTO (maquetado simple) -->
+    <section id="contacto" class="contact">
+      <div class="container">
+        <header class="section-head">
+          <h2>Contacto</h2>
+          <p>A continuación, completá el formulario o comunicate con nosotros a través de nuestros datos de contacto. </p>
+        </header>
+        <div class="contact-row">
+          <form class="card form" action="#" method="post">
+            <input type="text" name="nombre" placeholder="Tu nombre">
+            <input type="email" name="email" placeholder="Tu email">
+            <textarea name="mensaje" rows="6" placeholder="Tu mensaje"></textarea>
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+          <aside class="card info">
+            <h3></h3>
+            <p> a. del valle 4347<br>+54 11 2529-5619<br> ornellapappalardo@gmail.com</p>
+            <div class="fake-map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.092052587023!2d-58.72716898814456!3d-34.57653727285126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbded470b1165%3A0x8750197b390563ac!2sArist%C3%B3bulo%20del%20Valle%204347%2C%20B1663%20San%20Miguel%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1755640837692!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <small>© 2025 MF motores— Todos los derechos reservados.</small>
+      <div class="foot-links">
+        <a href="#">Términos</a>
+        <span>•</span>
+        <a href="#">Privacidad</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
